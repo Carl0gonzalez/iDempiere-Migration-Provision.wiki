@@ -1,1 +1,5 @@
-Welcome to the iDempiere-Migration-Provision wiki!
+# iDempiere Portable
+
+Migrate a configured iDempiere Linux installation while preserving application files, plugins, instance identity, ports and runtime versions. Use this documentation for an Ubuntu x86_64 destination with local PostgreSQL and systemd. Move the database and external attachments as independent artifacts. Keep the source available until acceptance and rollback plans are complete.
+
+Start with [Getting Started](https://github.com/Carl0gonzalez/iDempiere-Migration-Provision/wiki/Getting-Started), [Compatibility Matrix](https://github.com/Carl0gonzalez/iDempiere-Migration-Provision/wiki/Compatibility-Matrix) and [Migration Checklist](https://github.com/Carl0gonzalez/iDempiere-Migration-Provision/wiki/Migration-Checklist). The [Spanish migration guide](https://github.com/Carl0gonzalez/iDempiere-Migration-Provision/wiki/Guia-de-migracion) walks through the main procedures. Development features require the multiversion branch. Run all migration phases only with trusted scripts, packages and dumps.
